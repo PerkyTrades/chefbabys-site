@@ -1,0 +1,35 @@
+media:
+  input: img/menu
+  output: img/menu
+content:
+  - name: weekly-menu
+    label: This week's menu
+    type: file
+    path: menu.json
+    fields:
+      - name: drop
+        label: Drop details
+        type: object
+        fields:
+          - { name: orderBy, label: Order by, type: string }
+          - { name: pickup, label: Pickup, type: string }
+          - { name: delivery, label: Delivery, type: string }
+          - { name: cashDeposit, label: Cash deposit note, type: string }
+      - name: items
+        label: Plates
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{name} · ${price}'
+        fields:
+          - { name: id, label: Plate ID (no spaces), type: string, required: true }
+          - { name: name, label: Plate name, type: string, required: true }
+          - { name: desc, label: Description, type: text }
+          - { name: price, label: Price ($), type: number, required: true, options: { min: 0 } }
+          - { name: deal, label: Deal price ($) - optional, type: number, options: { min: 0 } }
+          - { name: dealNote, label: Deal note - optional, type: string }
+          - { name: tag, label: Badge text, type: string }
+          - { name: img, label: Photo, type: image }
+          - { name: alt, label: Photo description, type: string }
+          - { name: available, label: Show on menu, type: boolean, default: true }

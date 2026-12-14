@@ -1,0 +1,72 @@
+{
+  "drop": {
+    "orderBy": "Thursday, 8:00 PM",
+    "pickup": "Friday, free. Address sent with your confirmation",
+    "delivery": "Friday, local areas, $7",
+    "cashDeposit": "$5 deposit holds your plate"
+  },
+  "items": [
+    {
+      "id": "alfredo",
+      "name": "Cajun Chicken & Shrimp Alfredo",
+      "desc": "Blackened chicken and shrimp over fettuccine in a creamy Cajun Alfredo sauce, garlic bread on the side.",
+      "price": 25,
+      "tag": "First 10 · $5 off",
+      "img": "img/menu/alfredo.webp",
+      "alt": "Cajun chicken and shrimp Alfredo pasta",
+      "available": true,
+      "deal": 20,
+      "dealNote": "First 10 orders"
+    },
+    {
+      "id": "oxtail",
+      "name": "Oxtail Plate",
+      "desc": "Slow-braised oxtails in rich gravy with baked mac and cheese, collard greens, and rice.",
+      "price": 28,
+      "tag": "Sunday favorite",
+      "img": "img/menu/oxtail.jpeg",
+      "alt": "Oxtail plate with mac and cheese and collard greens",
+      "available": true
+    },
+    {
+      "id": "fried-chicken",
+      "name": "Fried Chicken Plate",
+      "desc": "Golden, seasoned fried chicken with baked mac and cheese and your choice of greens or cabbage.",
+      "price": 22,
+      "tag": "Crowd pleaser",
+      "img": "img/menu/fried-chicken.jpeg",
+      "alt": "Fried chicken with mac and cheese",
+      "available": true
+    },
+    {
+      "id": "salmon",
+      "name": "Honey Glazed Salmon Plate",
+      "desc": "Glazed salmon fillet over rice with broccoli, sweet, savory, and a little lighter.",
+      "price": 26,
+      "tag": "Lighter plate",
+      "img": "img/menu/salmon.jpeg",
+      "alt": "Honey glazed salmon with rice and broccoli",
+      "available": true
+    },
+    {
+      "id": "seafood-salad",
+      "name": "Seafood Salad · 10 oz",
+      "desc": "Shrimp and crab folded into Chef Baby’s seasoned creamy dressing. Cold, fresh, and loaded.",
+      "price": 15,
+      "tag": "Add-on favorite",
+      "img": "img/menu/seafood-salad.jpeg",
+      "alt": "Seafood salad bowl with shrimp and crab",
+      "available": true
+    },
+    {
+      "id": "banana-pudding",
+      "name": "Banana Pudding Cup",
+      "desc": "Layers of pudding, fresh banana, and vanilla wafers. Save room, or don’t, we won’t judge.",
+      "price": 8,
+      "tag": "Sweet finish",
+      "img": "img/menu/banana-pudding.jpeg",
+      "alt": "Banana pudding cup with whipped cream",
+      "available": true
+    }
+  ]
+}
